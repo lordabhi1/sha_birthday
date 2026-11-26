@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday Sha 💜</title>
+<meta name="theme-color" content="#7b3fe4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🥟%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Baloo+2:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--purple:#7b3fe4;--pink:#ff4fa3;--cyan:#29d3ff;--yellow:#ffd23f;--lime:#a6f04a;--ink:#1d1233;--paper:#f8f1ff;color-scheme:light}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Baloo 2",system-ui,sans-serif;font-size:18px;line-height:1.5;overflow-x:hidden;padding-bottom:env(safe-area-inset-bottom,0px)}
+h1,h2{font-family:"Bagel Fat One","Baloo 2",system-ui,sans-serif;font-weight:400;margin:0;line-height:1}
+.wrap{max-width:560px;margin:0 auto;padding:0 18px}
+.btn{font:inherit;font-weight:800;font-size:18px;background:var(--yellow);color:var(--ink);border:3px solid var(--ink);border-radius:16px;padding:12px 26px;cursor:pointer;box-shadow:4px 4px 0 var(--ink);transition:transform .1s,box-shadow .1s}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+button:focus-visible{outline:4px solid var(--cyan);outline-offset:3px}
+
+/* hero */
+.hero{min-height:100svh;background:linear-gradient(160deg,var(--purple),#b14cf0 55%,var(--pink));color:#fff;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:calc(30px + env(safe-area-inset-top,0px)) 20px 40px;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(50px,16vw,92px);text-shadow:4px 4px 0 var(--ink)}
+.age{font-family:"Bagel Fat One",sans-serif;font-size:clamp(90px,30vw,150px);color:var(--yellow);-webkit-text-stroke:3px var(--ink);text-shadow:6px 6px 0 var(--ink);transform:rotate(-6deg);margin:6px 0 10px;line-height:1}
+.hero p{margin:0 0 22px;font-size:19px}
+.f{position:absolute;font-size:34px;animation:fl 5s ease-in-out infinite;user-select:none}
+@keyframes fl{50%{transform:translateY(-16px) rotate(12deg)}}
+
+section{padding:70px 0 0}
+h2{font-size:clamp(32px,9vw,44px);color:var(--purple);margin-bottom:6px}
+.hint{margin:0 0 18px;color:#6a5a8a}
+
+/* chat */
+.chat{background:#fff;border:3px solid var(--ink);border-radius:26px;box-shadow:8px 8px 0 var(--pink);padding:18px 14px;min-height:200px}
+.b{max-width:82%;padding:10px 15px;border-radius:20px;margin:8px 0;width:fit-content;animation:pop .25s ease-out;word-wrap:break-word}
+.him{background:var(--purple);color:#fff;border-bottom-left-radius:6px}
+.her{background:var(--pink);color:#fff;margin-left:auto;border-bottom-right-radius:6px}
+.dots{display:inline-flex;gap:5px;padding:14px 16px}
+.dots i{width:8px;height:8px;border-radius:50%;background:#fff;opacity:.5;animation:dt 1s infinite}
+.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+@keyframes dt{50%{opacity:1;transform:translateY(-3px)}}
+@keyframes pop{from{transform:scale(.85);opacity:0}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.chip{font:inherit;font-weight:600;font-size:16px;background:#fff;border:3px solid var(--pink);color:var(--ink);border-radius:999px;padding:6px 16px;cursor:pointer}
+.chip:disabled{opacity:.35;cursor:default}
+
+/* game */
+.stats{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-weight:800;font-size:20px}
+.bar{height:16px;border:3px solid var(--ink);border-radius:99px;background:#fff;overflow:hidden;flex:1;margin:0 12px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--pink));transition:width .2s}
+.arena{position:relative;height:380px;border:3px solid var(--ink);border-radius:22px;background:linear-gradient(#e9d9ff,#fde0f0);overflow:hidden;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.arena .start{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.fall{position:absolute;top:-60px;font-size:44px;cursor:pointer;animation:drop linear forwards;line-height:1;padding:6px}
+@keyframes drop{to{transform:translateY(470px) rotate(40deg)}}
+.fall.gone{animation:none;transform:scale(1.8);opacity:0;transition:.2s}
+
+/* coupons */
+.coupons{display:grid;gap:14px;position:relative}
+.coupon{font:inherit;text-align:left;cursor:pointer;display:flex;align-items:center;gap:14px;background:#fff;border:3px dashed var(--purple);border-radius:16px;padding:14px 16px;color:var(--ink);transition:transform .15s}
+.coupon .e{font-size:32px}
+.coupon .t{flex:1;font-weight:600;line-height:1.3}
+.coupon small{display:block;font-weight:400;color:#6a5a8a}
+.coupon.done{background:var(--lime);border-style:solid;border-color:var(--ink);transform:rotate(-1deg)}
+.locked .coupon{filter:blur(5px);pointer-events:none}
+.lock{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px;text-align:center;padding:20px;z-index:2}
+.locked + .x{display:none}
+.coupons:not(.locked) .lock{display:none}
+
+.end{text-align:center;padding:70px 0 90px;font-family:"Bagel Fat One",sans-serif;font-size:clamp(28px,8vw,40px);color:var(--pink);line-height:1.15}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:9;width:100%;height:100%}
+@media (prefers-reduced-motion:reduce){.f,.dots i{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<canvas id="fx"></canvas>
+
+<header class="hero">
+  <span class="f" style="left:8%;top:10%">🥟</span>
+  <span class="f" style="right:9%;top:8%;animation-delay:-2s">💜</span>
+  <span class="f" style="left:10%;bottom:9%;animation-delay:-1s">📚</span>
+  <span class="f" style="right:10%;bottom:12%;animation-delay:-3s">✨</span>
+  <p>Sha,</p>
+  <h1>Happy<br>Birthday!</h1>
+  <div class="age" id="age">28</div>
+  <p>I can’t be there, so I built this for you.</p>
+  <button class="btn" id="go">Tap me 💜</button>
+</header>
+
+<main class="wrap">
+
+<section id="chat">
+  <h2>Messages</h2>
+  <p class="hint">you have a few from me</p>
+  <div class="chat" id="log"></div>
+  <div class="chips" id="chips" hidden></div>
+</section>
+
+<section id="game">
+  <h2>Catch the momos</h2>
+  <p class="hint">Get 28 to unlock your gifts. Purple hearts count double.</p>
+  <div class="stats"><span id="n">0</span><div class="bar"><i id="bar"></i></div><span>28</span></div>
+  <div class="arena" id="arena"><div class="start"><button class="btn" id="play">Start 🥟</button></div></div>
+</section>
+
+<section>
+  <h2>Your gifts</h2>
+  <p class="hint">Tap to open each one</p>
+  <div class="coupons locked" id="gifts">
+    <div class="lock">🔒 Catch 28 momos first</div>
+    <button class="coupon"><span class="e">🥟</span><span class="t">A full momo date<small>I’m paying. No limit.</small></span></button>
+    <button class="coupon"><span class="e">🧳</span><span class="t">Our trip, rebooked<small>You pick the place.</small></span></button>
+    <button class="coupon"><span class="e">🎬</span><span class="t">Disney night<small>Your pick. I won’t complain once.</small></span></button>
+    <button class="coupon"><span class="e">🫂</span><span class="t">The longest hug ever<small>No time limit.</small></span></button>
+  </div>
+</section>
+
+<div class="end">Borahae, Sha 💜<br>See you soon.</div>
+</main>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* confetti */
+var cv=$('fx'),x=cv.getContext('2d'),bits=[],on=false,em=['🥟','💜','✨','📚'],cols=['#7b3fe4','#ff4fa3','#29d3ff','#ffd23f','#a6f04a'];
+function rs(){cv.width=innerWidth;cv.height=innerHeight}rs();addEventListener('resize',rs);
+function burst(n,px,py){for(var i=0;i<n;i++)bits.push({x:px||innerWidth/2,y:py||innerHeight*.6,vx:(Math.random()-.5)*16,vy:-Math.random()*16-5,s:Math.random()*8+5,c:cols[i%5],a:1,e:Math.random()<.25?em[i%4]:null,r:Math.random()*6});if(!on){on=true;loop()}}
+function loop(){x.clearRect(0,0,cv.width,cv.height);bits.forEach(function(b){b.x+=b.vx;b.y+=b.vy;b.vy+=.4;b.vx*=.99;b.a-=.007;b.r+=.2;x.globalAlpha=Math.max(b.a,0);if(b.e){x.font=(b.s*3)+'px serif';x.fillText(b.e,b.x,b.y)}else{x.fillStyle=b.c;x.save();x.translate(b.x,b.y);x.rotate(b.r);x.fillRect(-b.s/2,-b.s/4,b.s,b.s/2);x.restore()}});bits=bits.filter(function(b){return b.a>0&&b.y<innerHeight+50});if(bits.length)requestAnimationFrame(loop);else{on=false;x.clearRect(0,0,cv.width,cv.height)}}
+function go(id){$(id).scrollIntoView({behavior:calm?'auto':'smooth'})}
+
+/* hero */
+$('age').onclick=function(){burst(40)};
+var started=false;
+$('go').onclick=function(){burst(calm?30:150);go('chat');if(!started){started=true;setTimeout(talk,700)}};
+
+/* chat */
+var log=$('log'),msgs=[
+"Sha 🥺",
+"Happy birthday, my love 💜",
+"I hate that I’m not next to you today. We were supposed to be on a trip right now.",
+"Instead I’m just here, missing you way too much.",
+"You’re the strongest person I know. And also the biggest softie. I love that you’re both.",
+"You always say things straight to my face. Even that I love 😅",
+"The trips are only postponed. I owe you every one of them. And a lot of momos 🥟",
+"Now go be dramatic and eat too much. Today is yours."];
+var i=0;
+function bubble(t,cls){var d=document.createElement('div');d.className='b '+cls;d.textContent=t;log.appendChild(d);return d}
+function talk(){
+  if(i>=msgs.length){showChips();return}
+  var d=bubble('','him');d.innerHTML='<span class="dots"><i></i><i></i><i></i></span>';
+  setTimeout(function(){d.textContent=msgs[i++];setTimeout(talk,700)},Math.min(400+msgs[i].length*22,1700));
+}
+var replies=[
+ ["I miss you too 💜","Come here. Big hug 🫂 Soon, I promise."],
+ ["Where’s my momo 😤","Next time you get a whole plate. Two. Fine, three."],
+ ["I love you 💜","Love you more, Sha. Always."]];
+function showChips(){var c=$('chips');c.hidden=false;replies.forEach(function(r){var b=document.createElement('button');b.className='chip';b.textContent=r[0];b.onclick=function(){b.disabled=true;bubble(r[0],'her');burst(25);setTimeout(function(){bubble(r[1],'him')},700)};c.appendChild(b)})}
+
+/* game */
+var ar=$('arena'),n=0,run=false,tm,goal=28;
+function spawn(){
+  if(!run)return;
+  var heart=Math.random()<.14,e=document.createElement('div');
+  e.className='fall';e.textContent=heart?'💜':'🥟';
+  e.style.left=(Math.random()*(ar.clientWidth-60)+5)+'px';
+  e.style.animationDuration=(2.4+Math.random()*1.6)+'s';
+  var hit=function(ev){ev.preventDefault();if(e.classList.contains('gone'))return;e.classList.add('gone');add(heart?2:1);setTimeout(function(){e.remove()},200)};
+  e.addEventListener('pointerdown',hit);
+  e.addEventListener('animationend',function(){e.remove()});
+  ar.appendChild(e);
+  tm=setTimeout(spawn,520+Math.random()*350);
+}
+function add(k){n=Math.min(goal,n+k);$('n').textContent=n;$('bar').style.width=(n/goal*100)+'%';if(n>=goal)win()}
+function win(){
+  run=false;clearTimeout(tm);
+  ar.querySelectorAll('.fall').forEach(function(f){f.remove()});
+  ar.innerHTML='<div class="start" style="flex-direction:column;text-align:center;font-family:\'Bagel Fat One\',sans-serif;font-size:34px;color:#7b3fe4">28 momos! 🎉<br><span style="font-family:\'Baloo 2\';font-size:18px;color:#1d1233">Your gifts are open</span></div>';
+  burst(calm?40:220);
+  $('gifts').classList.remove('locked');
+  setTimeout(function(){go('gifts')},1400);
+}
+$('play').onclick=function(){ar.querySelector('.start').remove();run=true;n=0;spawn()};
+
+/* gifts */
+document.querySelectorAll('.coupon').forEach(function(c){c.onclick=function(){if(!c.classList.contains('done')){c.classList.add('done');c.querySelector('small').textContent+=' ✅ Yours forever.';burst(calm?15:45)}}});
+})();
+</script>
+</body>
+</html>
